@@ -1,0 +1,17 @@
+,model,classes,bs,lr,dp,sampling,accuracy
+0,KeywordTransformer,12,128,0.0001,0.3,undersampling,0.7776096822995462
+1,KeywordTransformer,12,128,0.0001,0.5,undersampling,0.5473800027506532
+2,KeywordTransformer,12,128,0.001,0.3,undersampling,0.886535552193646
+3,KeywordTransformer,12,128,0.001,0.5,undersampling,0.8632925319763444
+4,KeywordTransformer,12,64,0.0001,0.3,undersampling,0.7905377527162701
+5,KeywordTransformer,12,64,0.0001,0.5,undersampling,0.5290881584376289
+6,KeywordTransformer,12,64,0.001,0.3,undersampling,0.8638426626323752
+7,KeywordTransformer,12,64,0.001,0.5,undersampling,0.8665933159125292
+8,SpeechRNN,12,128,0.0001,0.3,undersampling,0.7825608582038234
+9,SpeechRNN,12,128,0.0001,0.5,undersampling,0.8707192958327603
+10,SpeechRNN,12,128,0.001,0.3,undersampling,0.8940998487140696
+11,SpeechRNN,12,128,0.001,0.5,undersampling,0.8910741301059002
+12,SpeechRNN,12,64,0.0001,0.3,undersampling,0.8807591803053225
+13,SpeechRNN,12,64,0.0001,0.5,undersampling,0.9037271351946087
+14,SpeechRNN,12,64,0.001,0.3,undersampling,0.8566909641039747
+15,SpeechRNN,12,64,0.001,0.5,undersampling,0.9096410397469399

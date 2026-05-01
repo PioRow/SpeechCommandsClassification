@@ -1,7 +1,7 @@
 import os
-from src_utils import all_classes
+from src.src_utils import all_classes
 import shutil
-from src_utils import  SEED
+from src.src_utils import  SEED
 import torchaudio
 import torch
 import splitfolders
